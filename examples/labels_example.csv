@@ -1,0 +1,4 @@
+start,end,condition
+1,12,control (3 substrates x 4 points)
+13,24,variant (3 substrates x 4 points)
+25,27,extra points
